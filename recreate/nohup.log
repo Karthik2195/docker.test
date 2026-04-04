@@ -1,0 +1,25 @@
+
+> recreate@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.69:3000
+- Environments: .env
+✓ Ready in 440ms
+
+ GET /?category=men 200 in 383ms (next.js: 121ms, application-code: 263ms)
+ GET /?category=women 200 in 33ms (next.js: 7ms, application-code: 26ms)
+ GET / 200 in 77ms (next.js: 3ms, application-code: 73ms)
+ GET /?category=women 200 in 35ms (next.js: 7ms, application-code: 29ms)
+ GET /?category=women 200 in 34ms (next.js: 7ms, application-code: 27ms)
+ GET /admin 200 in 66ms (next.js: 37ms, application-code: 29ms)
+ POST /api/upload 200 in 100ms (next.js: 81ms, application-code: 19ms)
+ POST /api/products 200 in 38ms (next.js: 30ms, application-code: 8ms)
+ GET /admin 200 in 46ms (next.js: 7ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 8ms, application-code: 31ms)
+ GET /?category=men 200 in 38ms (next.js: 5ms, application-code: 33ms)
+ GET /products/cmnkmrr390000r3o5pxxxczj7 404 in 53ms (next.js: 38ms, application-code: 16ms)
+ GET /products/cmnkmrr390000r3o5pxxxczj7 404 in 31ms (next.js: 1721µs, application-code: 29ms)
+ GET /products/cmnkmrr390000r3o5pxxxczj7 404 in 33ms (next.js: 5ms, application-code: 28ms)
+ GET /products/cmnkmrr390000r3o5pxxxczj7 404 in 34ms (next.js: 2ms, application-code: 32ms)

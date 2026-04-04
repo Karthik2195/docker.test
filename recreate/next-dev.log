@@ -1,0 +1,7 @@
+▲ Next.js 16.2.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.69:3000
+- Environments: .env
+✓ Ready in 394ms
+
+ GET /?category=men 200 in 264ms (next.js: 102ms, application-code: 162ms)
