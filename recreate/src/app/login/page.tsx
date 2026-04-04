@@ -33,11 +33,15 @@ export default function Login() {
   return (
     <div style={{ minHeight: '100vh', backgroundColor: '#fff', display: 'flex', flexDirection: 'column', alignItems: 'center', fontFamily: 'Arial, sans-serif', color: '#111' }}>
       
-      {/* Amazon Isolated Logo Header */}
-      <div style={{ marginTop: '20px', marginBottom: '16px' }}>
-        <Link href="/">
-          <img src="/logo.png?v=7" alt="Recreate Logo" style={{ width: '150px', height: 'auto', objectFit: 'contain' }} />
-        </Link>
+      {/* Active Vector Logo Component */}
+      <div style={{ marginTop: '30px', marginBottom: '20px' }}>
+         <Link href="/" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textDecoration: 'none', color: '#111' }}>
+            <svg width="56" height="32" viewBox="0 0 100 60" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" style={{ marginBottom: '6px' }}>
+              <path d="M50 10 C 60 -5, 70 15, 50 25 L 10 50 C 5 55, 10 60, 20 60 L 80 60 C 90 60, 95 55, 90 50 L 50 25" />
+            </svg>
+            <span style={{ fontFamily: 'Georgia, serif', fontSize: '32px', fontWeight: 900, margin: 0, padding: 0, lineHeight: 1, letterSpacing: '1px' }}>RECREATE</span>
+            <span style={{ fontSize: '12px', fontWeight: 800, letterSpacing: '5px', margin: 0, padding: 0, marginTop: '4px' }}>CLOSET</span>
+         </Link>
       </div>
 
       {/* Main Authentication Box */}

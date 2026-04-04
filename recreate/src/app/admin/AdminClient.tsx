@@ -30,6 +30,16 @@ export default function AdminClient({ initialOrders = [], initialProducts = [] }
       let finalImageUrl = product.imageUrl
       if (imageFile) {
         finalImageUrl = await uploadFile(imageFile)
+      } else if (finalImageUrl.includes('instagram.com/p/') || finalImageUrl.includes('instagram.com/reel/')) {
+        const igRes = await fetch('/api/instagram', { method: 'POST', body: JSON.stringify({ url: finalImageUrl }) })
+        if (igRes.ok) {
+           const igData = await igRes.json()
+           finalImageUrl = igData.imageUrl
+        } else {
+           if (!confirm('Could not extract the Instagram photo automatically due to privacy walls. Proceed with broken URL?')) {
+              setLoading(false); return;
+           }
+        }
       }
 
       const payload = { ...product, imageUrl: finalImageUrl }

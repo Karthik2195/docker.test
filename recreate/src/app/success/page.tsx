@@ -1,9 +1,11 @@
 import Link from 'next/link'
+import ClientAlert from './ClientAlert'
 
 export default async function SuccessPage({ searchParams }: { searchParams: Promise<{ order_id?: string }> }) {
   const p = await searchParams;
   return (
     <div style={{ textAlign: 'center', marginTop: '5rem', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+       <ClientAlert />
        <div style={{ background: '#e8f8f5', padding: '3rem 4rem', borderRadius: '1rem', border: '1px solid #27ae60' }}>
          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#27ae60" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginBottom: '1rem' }}>
            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>

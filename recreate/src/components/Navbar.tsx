@@ -57,9 +57,13 @@ export default function Navbar({ session }: { session: any }) {
       <nav className="navbar glass" style={{ position: 'sticky', top: 0, zIndex: 100 }}>
         <div className="container navbar-content" style={{ display: 'flex', alignItems: 'center', gap: '2rem' }}>
           
-          {/* Physical Logo from Design */}
-          <Link href="/" className="logo" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textDecoration: 'none' }}>
-            <img src="/logo.png?v=7" alt="Recreate Closet" style={{ height: '70px', objectFit: 'contain' }} />
+          {/* Vector SVG and Typography Logo */}
+          <Link href="/" className="logo" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textDecoration: 'none', color: '#111', marginTop: '4px' }}>
+            <svg width="46" height="26" viewBox="0 0 100 60" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" style={{ marginBottom: '4px' }}>
+              <path d="M50 10 C 60 -5, 70 15, 50 25 L 10 50 C 5 55, 10 60, 20 60 L 80 60 C 90 60, 95 55, 90 50 L 50 25" />
+            </svg>
+            <span style={{ fontFamily: 'Georgia, serif', fontSize: '22px', fontWeight: 900, margin: 0, padding: 0, lineHeight: 1, letterSpacing: '1px' }}>RECREATE</span>
+            <span style={{ fontSize: '10px', fontWeight: 800, letterSpacing: '4px', margin: 0, padding: 0, marginTop: '2px' }}>CLOSET</span>
           </Link>
 
           <form onSubmit={handleSearch} style={{ flex: 1, display: 'flex', maxWidth: '500px' }}>

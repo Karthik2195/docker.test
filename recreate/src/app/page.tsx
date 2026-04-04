@@ -42,9 +42,11 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ q
                 return (
                   <Link href={`/products/${product.id}`} key={product.id} className="card" style={{ textDecoration: 'none', color: 'inherit' }}>
                     {product.imageUrl ? (
-                      <img src={product.imageUrl} alt={product.title} style={{ width: '100%', height: '240px', objectFit: 'cover', borderBottom: '1px solid var(--border)' }} />
+                      <div style={{ width: '100%', height: '280px', background: '#f8f9fa', display: 'flex', alignItems: 'center', justifyContent: 'center', borderBottom: '1px solid var(--border)' }}>
+                        <img src={product.imageUrl} alt={product.title} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+                      </div>
                     ) : (
-                      <div style={{ width: '100%', height: '240px', background: 'var(--bg-secondary)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>No Image</div>
+                      <div style={{ width: '100%', height: '280px', background: 'var(--bg-secondary)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>No Image</div>
                     )}
                     <div style={{ padding: '1.25rem' }}>
                       <h3 style={{ margin: '0 0 0.5rem 0', fontSize: '1.1rem' }}>{product.title}</h3>
