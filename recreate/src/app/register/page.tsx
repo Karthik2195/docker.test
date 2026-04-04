@@ -34,8 +34,7 @@ export default function Register() {
     })
     
     if (res.ok) {
-      router.push('/')
-      router.refresh()
+      window.location.href = '/'
     } else {
       const data = await res.json()
       alert(data.error)

@@ -15,6 +15,7 @@ type CartContextType = {
   removeFromCart: (productId: string) => void;
   clearCart: () => void;
   total: number;
+  isMounted: boolean;
 };
 
 const CartContext = createContext<CartContextType | undefined>(undefined);
@@ -56,7 +57,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
 
   return (
-    <CartContext.Provider value={{ cart, addToCart, removeFromCart, clearCart, total }}>
+    <CartContext.Provider value={{ cart, addToCart, removeFromCart, clearCart, total, isMounted }}>
       {children}
     </CartContext.Provider>
   );
